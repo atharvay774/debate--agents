@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+outputs/debates/*.md
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
